@@ -116,8 +116,8 @@ nav a:hover, .top-link:hover {
 
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
-  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
   gap: clamp(1.5rem, 5vw, 4.5rem);
   padding-block: clamp(3rem, 6vw, 5.3rem) clamp(3rem, 5.3vw, 4.6rem);
 }
@@ -189,28 +189,15 @@ h1 {
   background: #eaf3ec;
 }
 
-.portrait-panel {
-  display: grid;
-  place-items: center;
-  padding: clamp(1rem, 3.2vw, 2rem);
-  overflow: hidden;
-  border: 1px solid #c1d6cb;
-  border-radius: .8rem;
-  background:
-    radial-gradient(circle at 1px 1px, #8da99c66 1px, transparent 1.2px) 0 0 / 15px 15px,
-    linear-gradient(142deg, #f7fbf5, #e1eee9 80%);
-}
-
 .portrait {
   display: block;
-  width: clamp(9.25rem, 17.5vw, 12rem);
+  justify-self: end;
+  width: clamp(5.25rem, 11vw, 8rem);
   max-width: 100%;
   height: auto;
-  padding: .28rem;
   border: 1px solid #bed0c5;
-  border-radius: .52rem;
-  background: #fcfdfa;
-  box-shadow: 0 14px 30px #1a3e3b16;
+  border-radius: .35rem;
+  box-shadow: 0 5px 16px #1a3e3b16;
 }
 
 .section {
@@ -437,11 +424,6 @@ address a {
 }
 
 @media (max-width: 52rem) {
-  .hero {
-    grid-template-columns: minmax(0, 1.36fr) minmax(0, 1fr);
-    gap: 1.5rem;
-  }
-
   .featured-paper {
     grid-template-columns: minmax(0, 1fr) minmax(9.5rem, 11rem);
   }
@@ -449,17 +431,33 @@ address a {
 
 @media (max-width: 42rem) {
   .hero {
-    grid-template-columns: 1fr;
+    gap: 1rem .85rem;
   }
 
-  .portrait-panel {
-    width: min(100%, 25rem);
-    min-height: 11.5rem;
-    padding: .9rem 1rem;
+  .hero-copy {
+    display: contents;
   }
 
   .portrait {
-    width: min(100%, 9rem);
+    grid-area: 1 / 2;
+  }
+
+  .hero-identity {
+    grid-area: 1 / 1;
+    align-self: center;
+  }
+
+  .hero-identity h1 {
+    margin-bottom: 0;
+    font-size: clamp(2.35rem, 11vw, 3.6rem);
+  }
+
+  .hero-intro, .contact-links {
+    grid-column: 1 / -1;
+  }
+
+  .contact-links {
+    margin-top: .25rem;
   }
 
   .featured-paper {

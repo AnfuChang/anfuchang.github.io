@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anfu Chang is a PhD student at Northeastern University working on scalable graph learning, graph partitioning, and efficient graph Transformer training.">
+  <title>Anfu Chang | Graph Learning Research</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="wordmark" href="#top" aria-label="Anfu Chang home">AC</a>
+      <nav aria-label="Main navigation">
+        <a href="#publications">Publications</a>
+        <a href="#research">Research</a>
+        <a href="#education">Education</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" id="main">
+    <section class="hero" aria-labelledby="name">
+      <div class="hero-copy">
+        <p class="affiliation">PhD Student, Northeastern University</p>
+        <h1 id="name">Anfu Chang</h1>
+        <p class="hero-intro">I study scalable graph learning, focusing on how graph partitioning and computation reuse can make graph Transformer training more efficient.</p>
+        <div class="contact-links">
+          <a class="button button-primary" href="mailto:changanfu@mails.neu.edu.cn">Email</a>
+          <a class="button button-secondary" href="https://github.com/AnfuChang">GitHub</a>
+        </div>
+      </div>
+      <div class="portrait-panel">
+        <img class="portrait" src="assets/anfu-chang.jpg" width="346" height="462" alt="Anfu Chang">
+      </div>
+    </section>
+
+    <section class="section publications" id="publications" aria-labelledby="publication-heading">
+      <h2 id="publication-heading">Selected Publications</h2>
+      <article class="featured-paper">
+        <div class="featured-main">
+          <p class="paper-status">AAAI-27 <span>Accepted</span></p>
+          <h3>One Partition Is Not Enough: Multi-View Batch Construction with Halo Augmentation for Efficient Graph Transformers</h3>
+          <p class="authors"><strong>Anfu Chang</strong>, Ying Yin, Zhengkui Wang, and Wen Shan</p>
+          <p class="paper-description">AURAFormer builds complementary graph partitions and uses halo nodes to recover graph context across batch boundaries.</p>
+        </div>
+        <div class="featured-meta">
+          <p>41st AAAI Conference on Artificial Intelligence</p>
+          <p>Main Technical Track</p>
+          <p>Montréal, Canada<span class="conference-date">16–23 February 2027</span></p>
+        </div>
+      </article>
+
+      <div class="paper-list">
+        <article class="paper-row">
+          <time class="paper-year" datetime="2026">2026</time>
+          <div>
+            <h3>A Vertex Partitioning Algorithm for Large-Scale Uncertain Graphs</h3>
+            <p class="authors">Huanqing Cui, <strong>Anfu Chang</strong>, Jinbin Zhu, Ruixia Liu, and Kekun Hu</p>
+            <p class="paper-venue"><cite>Concurrency and Computation: Practice and Experience</cite>, 38(2), e70580</p>
+          </div>
+          <a class="button button-secondary record-link" href="https://doi.org/10.1002/cpe.70580" aria-label="DOI for A Vertex Partitioning Algorithm for Large-Scale Uncertain Graphs">DOI</a>
+        </article>
+        <article class="paper-row">
+          <time class="paper-year" datetime="2025">2025</time>
+          <div>
+            <h3>A two-phase streaming edge partitioning algorithm for large-scale uncertain graphs</h3>
+            <p class="authors">Huanqing Cui, <strong>Anfu Chang</strong>, Kekun Hu, Gang Dong, and Jinbin Zhu</p>
+            <p class="paper-venue"><cite>Cluster Computing</cite>, 28(11), 746</p>
+          </div>
+          <a class="button button-secondary record-link" href="https://doi.org/10.1007/s10586-025-05338-5" aria-label="DOI for A two-phase streaming edge partitioning algorithm for large-scale uncertain graphs">DOI</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="research" aria-labelledby="research-heading">
+      <h2 id="research-heading">Research</h2>
+      <article class="project">
+        <div>
+          <h3>SCOPE-GT</h3>
+          <p>This project studies how tokenized graph Transformers can use relational evidence from the original graph and reuse node encodings and key/value projections across overlapping sequences.</p>
+          <p class="project-meta"><cite>Beyond the Token Sequence: Graph-Grounded Evidence and Shared Execution for Tokenized Graph Transformers</cite>. Manuscript under review.</p>
+        </div>
+        <a class="button button-secondary project-link" href="https://github.com/AnfuChang/SCOPE-GT">Source code</a>
+      </article>
+
+      <article class="experience">
+        <div class="experience-title">
+          <h3>Heterogeneous Acceleration for Distributed GNNs</h3>
+          <p class="entry-date"><time datetime="2022-08">Aug 2022</time> – <time datetime="2024-12">Dec 2024</time></p>
+        </div>
+        <p class="entry-meta">Graduate Student Team Lead, Natural Science Foundation of Shandong Province</p>
+        <p>I refactored PaGraph’s partitioner, optimized partition-aware data loading in DGL, and configured a Linux cluster with four servers and 16 GPUs for distributed graph learning experiments.</p>
+      </article>
+    </section>
+
+    <section class="section" id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <div class="education-list">
+        <article class="education-row">
+          <div>
+            <h3>Northeastern University</h3>
+            <p>PhD in Computer Science and Technology</p>
+            <p class="entry-meta">School of Computer Science and Engineering, Shenyang, China</p>
+          </div>
+          <p class="entry-date"><time datetime="2025-08">Aug 2025</time> – Present</p>
+        </article>
+        <article class="education-row">
+          <div>
+            <h3>Shandong University of Science and Technology</h3>
+            <p>Master’s in Computer Science and Technology</p>
+            <p class="entry-meta">Qingdao, China</p>
+          </div>
+          <p class="entry-date"><time datetime="2022-09">Sep 2022</time> – <time datetime="2025-06">Jun 2025</time></p>
+        </article>
+        <article class="education-row">
+          <div>
+            <h3>Bohai University</h3>
+            <p>Bachelor’s in Information and Computing Science</p>
+            <p class="entry-meta">Jinzhou, China</p>
+          </div>
+          <p class="entry-date"><time datetime="2018-09">Sep 2018</time> – <time datetime="2022-06">Jun 2022</time></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="patents" aria-labelledby="patents-heading">
+      <h2 id="patents-heading">Patent</h2>
+      <article class="patent">
+        <div>
+          <h3>Personalized Learning Path Recommendation Using a Graph Convolutional Neural Network</h3>
+          <p class="authors">Huanqing Cui, Dongxu Zhang, Qian Huang, Qiang Xu, <strong>Anfu Chang</strong>, and Fei Fan</p>
+          <p class="entry-meta">Chinese invention patent ZL 2024 1 1126094.7. Granted <time datetime="2024-11-12">12 November 2024</time>.</p>
+        </div>
+        <a class="button button-secondary record-link" href="https://patents.google.com/patent/CN118656406A/en">Patent record</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <address>
+        <span>Anfu Chang</span>
+        <a href="mailto:changanfu@mails.neu.edu.cn">changanfu@mails.neu.edu.cn</a>
+      </address>
+      <a class="top-link" href="#top">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
